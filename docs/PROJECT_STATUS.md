@@ -1,6 +1,6 @@
 # Project status and publication checkpoint
 
-Reviewed: **2026-09-24**. Application baseline:
+Application baseline:
 `0179605ceb2ce1465bd5edea39ec32586dece4a1` on `main`.
 The publication commit changes documentation only; it does not change application
 code, dependencies, migrations, provider settings, or databases.
