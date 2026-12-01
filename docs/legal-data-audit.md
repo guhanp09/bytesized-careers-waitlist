@@ -2,8 +2,6 @@
 
 Status: local pre-publication audit
 
-Audit date: 17 July 2026
-
 Repository: `guhanp09/bytesized-careers-waitlist`
 Scope: the current early-access website, not a launched marketplace
 
