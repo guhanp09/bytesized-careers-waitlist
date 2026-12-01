@@ -1,7 +1,5 @@
 # ByteSized Careers pre-launch legal readiness
 
-Review date: 17 July 2026
-
 Status: local public-review draft; not deployed
 Scope: early-access registration website only
 
