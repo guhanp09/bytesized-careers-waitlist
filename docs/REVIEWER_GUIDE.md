@@ -10,9 +10,7 @@ implemented experience, source, tests, and evolution without access to subscribe
   implementation below, then inspect the tests and representative fixes.
 - **Technical reviewer:** read the architecture and local setup, trace authorization
   through a server action, and compare database integration tests with unit coverage.
-- **Investor / product reviewer:** review the public journey and product boundaries.
-  The repository demonstrates implementation, not revenue, active-user numbers,
-  marketplace liquidity, customer acquisition efficiency, or product-market fit.
+- **Product reviewer:** start with the [founder case study](https://guhanp09.github.io/project-portfolio/bytesized-careers/) to see the early-access signups and manual matching workflow. Then review how the public registration journey captures role interests and saves progress.
 
 ## Five-minute public walkthrough
 

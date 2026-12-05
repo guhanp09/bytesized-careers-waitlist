@@ -1,27 +1,18 @@
 # ByteSized Careers — Early Access
 
-A standalone early-access application for a creator-economy hiring marketplace.
-People seeking work, hiring talent, or doing both can register their interest;
-operators can review structured demand, contactability, and acquisition sources.
+I built this registration flow to learn who wants help finding work or hiring creative talent in the creator economy. Job seekers, freelance recruiters and people doing both can register their interests and contact preferences.
 
-[Visit the early-access page](https://bytesizedcareers.com/early-access) ·
-[Reviewer guide](docs/REVIEWER_GUIDE.md) · [Architecture](docs/ARCHITECTURE.md) ·
-[Local setup](docs/LOCAL_DEVELOPMENT.md)
+**Hundreds signed up for early access.** I run a concierge service for early-access users, pairing job seekers and freelance recruiters when their requirements match. The [self-serve marketplace](https://github.com/guhanp09/bytesized-careers) is in pre-launch development.
 
-Built with **Next.js, React, TypeScript, Tailwind CSS, Drizzle, and PostgreSQL**.
-Maintained by **Guhan Purushothaman**.
+**[Read the founder case study](https://guhanp09.github.io/project-portfolio/bytesized-careers/)** · [Try the matching tutorial](https://guhanp09.github.io/project-portfolio/bytesized-careers/#tutorial) · [Live early access](https://bytesizedcareers.com/early-access)
 
-## What this project demonstrates
+[![ByteSized Careers case study showing the concierge matching exercise](https://guhanp09.github.io/project-portfolio/assets/previews/bytesized-careers.png)](https://guhanp09.github.io/project-portfolio/bytesized-careers/)
 
-This is more than a static signup page: it connects a progressive, resumable user
-journey to server-side validation, persistent storage, email verification, protected
-administration, and structured reporting. It is deliberately narrower than the
-[full marketplace](https://github.com/guhanp09/bytesized-careers).
+The flow saves progress, verifies email and captures role interests and optional contact preferences. This creates a structured view of who is signing up and gives people a way to return to an unfinished registration.
 
-The public site is an early-access registration experience—not live job matching,
-an automatic marketplace account, or a promise of an interview or job. Source
-publication is not a claim of production certification, traction, or legal approval.
-See [current evidence and remaining work](docs/PROJECT_STATUS.md).
+[Reviewer guide](docs/REVIEWER_GUIDE.md) · [Architecture](docs/ARCHITECTURE.md) · [Local setup](docs/LOCAL_DEVELOPMENT.md) · [Project status](docs/PROJECT_STATUS.md)
+
+Built with **Next.js, React, TypeScript, Tailwind CSS, Drizzle, and PostgreSQL**. Maintained by **Guhan Purushothaman**.
 
 ## Implemented experience
 
